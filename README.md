@@ -41,7 +41,7 @@ A lightweight Python backend microservice built with **FastAPI** and **Pydantic*
 
 Start the development server:
 ```bash
-fastapi dev server.py
+fastapi dev app/main.py
 ```
 
 Open your browser at `http://127.0.0.1:8000/docs` to access the interactive Swagger UI documentation.
